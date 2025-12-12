@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>روابط — تصميم احترافي</title>
+  <style>
+    :root{
+      --bg:#0a0012;
+      --card:#160026;
+      --accent:#8b00ff;
+      --accent2:#c060ff;
+      --text:#ffffff;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Tahoma',sans-serif;}
+    body{
+      background:var(--bg);
+      color:var(--text);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+    .container{
+      width:100%;
+      max-width:420px;
+      background:var(--card);
+      padding:25px;
+      border-radius:20px;
+      box-shadow:0 0 25px #8b00ff44;
+      text-align:center;
+    }
+    h1{
+      font-size:28px;
+      margin-bottom:10px;
+      color:var(--accent2);
+      text-shadow:0 0 10px var(--accent2);
+    }
+    p{opacity:.9;margin-bottom:25px;font-size:14px;}.link-box{
+  background:#12001c;
+  padding:18px;
+  margin:12px 0;
+  border-radius:15px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  cursor:pointer;
+  transition:0.25s;
+  box-shadow:0 0 8px #8b00ff33 inset;
+  border:1px solid #8b00ff55;
+  transform-style:preserve-3d;
+}
+.link-box:hover{
+  transform:translateY(-5px) scale(1.03) rotateX(8deg);
+  box-shadow:0 0 20px #8b00ff66;
+  border-color:var(--accent2);
+}
+.icon{
+  width:40px;
+  height:40px;
+  filter:drop-shadow(0 0 5px #8b00ff);
+}
+a{color:var(--text);text-decoration:none;width:100%;display:flex;align-items:center;gap:15px;}
+
+.eyeCounter{
+  position:fixed;
+  top:20px;
+  right:20px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:#150024cc;
+  padding:10px 15px;
+  border-radius:15px;
+  box-shadow:0 0 10px #8b00ff66;
+  border:1px solid #8b00ff55;
+}
+.eyeCounter img{width:28px;filter:drop-shadow(0 0 5px var(--accent));}
+
+  </style>
+</head>
+<body><div class="eyeCounter">
+  <img src="https://cdn-icons-png.flaticon.com/512/159/159604.png" />
+  <span id="visits">0</span>
+</div><div class="container">
+  <h1>phz 9niro</h1>
+  <p>جميع حساباتي الرسمية.</p>  <div class="link-box">
+    <a href="https://vm.tiktok.com/ZSHwHVHULeRj1-ZYFv8/" target="_blank">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" />
+      <span>TikTok</span>
+    </a>
+  </div>  <div class="link-box">
+    <a href="https://www.instagram.com/itz_duu_.x1?igsh=amJjbDV1ZjJ5OTVn" target="_blank">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/174/174855.png" />
+      <span>Instagram</span>
+    </a>
+  </div>  <div class="link-box">
+    <a href="https://youtube.com/@raano.x1?si=oY6oVTS9Zgzc-Dn8" target="_blank">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" />
+      <span>YouTube</span>
+    </a>
+  </div></div><script>
+  let count = localStorage.getItem('visitors');
+  if(!count){count=1;} else {count=parseInt(count)+1;}
+  localStorage.setItem('visitors',count);
+  document.getElementById("visits").textContent = count;
+</script></body>
+</html>
